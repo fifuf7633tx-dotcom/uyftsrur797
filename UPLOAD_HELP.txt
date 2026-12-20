@@ -1,0 +1,5 @@
+1. Unzip. project.godot must be at the TOP of your GitHub repo (not inside a sub-folder).
+2. The hidden folder .github/workflows/build-android.yml may not upload from a phone.
+   If Actions tab shows no workflow: GitHub > Add file > Create new file >
+   name: .github/workflows/build-android.yml  > paste contents of github-workflow/build-android.yml > Commit.
+3. Actions > "Build Lilelti APK (Godot)" > Run workflow > download artifact Lilelti-APK.
